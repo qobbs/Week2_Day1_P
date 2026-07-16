@@ -1,2 +1,2 @@
-# Week2_Day1_P
+# CPP_Practice
 Here I will be practicing my C++
